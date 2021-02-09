@@ -1,9 +1,15 @@
-* 3 Stars: No animal based products, or only certified. 
-* 2 Stars: Contains certified and non-certified animal based products. 
-* 1 Star : Contains animal based products and has no animal welfare certification.
+* 3 Stars: No critical products. Only uncritical (from non-rainforest land) or certified. 
+* 2 Stars: Contains certified and critical products. Or only ceritified which do not explicitly protect from deforestation. 
+* 1 Star : Contains critical products which destroy the rainforest.
   
 
-
+## Critical ingredient
+We defined “critical ingredients”, thus ingredients where their production is known to cause tropical rainforest deforestation. The critical ingredients are
+• Palm oil
+• Soy
+• Animal products: beef meat, pork meat, chicken meat, egg, milk products (because they are
+fed with soy)
+• Fish from fish farms (because they are fed with soy)
 
 We accept labels that guarantee through their certification that no tropical rainforest was cut, as well as producers that have shown high commitment to guarantee no deforestation.
 
