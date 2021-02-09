@@ -3,9 +3,9 @@ Eaternity has a special way we give ratings for the CO₂ values provided on ing
 This has important implications, as we can give a climate-friendly award for buffets, side-dishes or even snacks and food products. This means, we can apply what we are doing to many businesses. Also the overall restaurant comparison is fair. 
 
 ### Rating	Explanation
-* A:	very good (green)	:  Eating only these foods, would reduce our carbon footprint at least by ½ (the goal we need to reach by 2050)
-* B:	good (orange)	        :  These foods are better than average. Each of those will reduce your carbon footprint.
-* C:	not good (red)	        :  These foods are worse than average. Each of those will increase your carbon footprint.
+* A:	very good (green / 3 stars)	:  Eating only these foods, would reduce our carbon footprint at least by ½ (the goal we need to reach by 2050)
+* B:	good (orange / 2 stars)	        :  These foods are better than average. Each of those will reduce your carbon footprint.
+* C:	not good (red / 1 star)	        :  These foods are worse than average. Each of those will increase your carbon footprint.
 * D:	These are the 20% worse.:  Avoiding those foods should be your second priority.
 * E:	These are the 10% worse.:  Avoiding those foods should be your first priority.
 
