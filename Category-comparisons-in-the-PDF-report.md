@@ -1,5 +1,3 @@
-# Category comparisons in the PDF report
-
 On page three of our PDF report we show your emissions of the month broken down to various categories, like "plant" or "animal" based ingredients. Each category displays the weight (in kg) and its total CO₂ emissions (in kg). Next to them we display a comparison to all restaurants that we are measuring. 
 
 This comparison is made by averaging the CO₂ values of the respective category over all restaurants. While making sure that each restaurant is normalized to the same size (amount of guests) to your unit. This is done with the [Food Unit](https://github.com/Eaternity/eaternity-website/wiki/FoodUnit-Documentation-(for-rating-CO₂-and-Water)).
