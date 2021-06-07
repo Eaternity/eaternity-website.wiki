@@ -14,7 +14,7 @@ Previously we normalized by weight or by kcal. This lead to various issues. Norm
 
 ## How does it work?
 
-We create a food-unit to normalize all food items. This food-unit is orthogonal (independent) to our Climate Score, Water Footprint and our Health Score. Which means it cannot have any of their metrics included that indicate healthy foods (like: fiber, high trans fatty acids, low polyunsaturated fatty acids, sodium, etc.). It serves as a proper normalization function.
+We create a unit (DRU) respective to the daily requirement of a person to normalize all food items. This DRU is orthogonal (independent) to our Climate Score, Water Footprint and our Health Score. Which means it cannot have any of their metrics included that indicate healthy foods (like: fiber, high trans fatty acids, low polyunsaturated fatty acids, sodium, etc.). It serves as a proper normalization function.
 
 We include the following nutrients, respective to their recommended daily amounts (as given by the [German Health Society (DGE)](https://www.dge.de/wissenschaft/referenzwerte/) and other commonly used standards, like the [Nutrient Rich Food (NRF) index](https://academic.oup.com/ajcn/article/91/4/1095S/4597206)):
 
@@ -24,9 +24,9 @@ We include the following nutrients, respective to their recommended daily amount
 * kJ (the rest of it) / 6000 kJ
 * g water / 2500 g
 * g (weight - “minus” water) / 600 g
-
+divided by 5
 
 Example
-100g whole-grain cereals contains 10g proteins, 7g fats, 1434 KJ, 16g water - 84g dry-weight. Hence the food-unit is: 10/50 + 7/66 + (1434 - 17 x 10 - 37 x 7)/6000 + 16/2500 + 84 /600 = 0.62
+100g whole-grain cereals contains 10g proteins, 7g fats, 1434 KJ, 16g water - 84g dry-weight. Hence the DRU is: (10/50 + 7/66 + (1434 - 17 x 10 - 37 x 7)/6000 + 16/2500 + 84 /600) / 5 = 0.124
 
-Given a CO₂ value of 85g CO₂ / 100g - now we have 137 g CO₂/Food-Unit. This currently scores better than 74% of all our products.
+Given a CO₂ value of 85g CO₂ / 100g - now we have 137 g CO₂/DRU. This currently scores better than 74% of all our products.
