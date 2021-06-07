@@ -1,1 +1,1 @@
-Menus with ingredients that travel less than 200 km (subject to change) on average receive the 3-star locality score.
+Menus with ingredients that travel less than 200 km (subject to change) on average (maybe in terms of CO₂ emissions) receive the 3-star locality score.
