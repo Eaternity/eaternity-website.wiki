@@ -24,7 +24,7 @@ We include the following nutrients, respective to their recommended daily amount
 * kJ (the rest of it) / 6000 kJ
 * g water / 2500 g
 * g (weight - “minus” water) / 600 g
-divided by 5
+* divided by 5
 
 Example
 100g whole-grain cereals contains 10g proteins, 7g fats, 1434 KJ, 16g water - 84g dry-weight. Hence the DRU is: (10/50 + 7/66 + (1434 - 17 x 10 - 37 x 7)/6000 + 16/2500 + 84 /600) / 5 = 0.124
