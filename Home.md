@@ -15,3 +15,4 @@
 
 # Join the team
 
+https://docs.google.com/document/d/1HSGBjvjXGntivG9cwyNPr6M4FDWbixyy/edit
