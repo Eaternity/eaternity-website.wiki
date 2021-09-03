@@ -1,4 +1,4 @@
-#FAQ
+# FAQ
 
 ## Questions regarding the Eaternity App
 ### 1. How do I get access to CO₂ data from food products?
@@ -56,13 +56,12 @@ View a list of our current software partners [here](https://eaternity.org/app/pa
 ## Questions regarding the Eaternity Score
 
 ### 10. What is included in the CO₂ assessment, what is not part of it?
-When determining the CO₂ footprint of food, we work with standardized questionnaires that record the CO₂ emissions of the product from the production to the landfill. This therefore includes cultivation & production of the ingredients, production processes, transport, storage as well as production & disposal of the packaging. It does not include the use of the product by the consumer (e.g. cooking or throwing away).
+When determining the CO₂ footprint of food, we work with tailored questionnaires that record the CO₂ emissions of the product from the cradle to gate. This includes cultivation & production of the ingredients, production processes, transport, storage as well as production & disposal of the packaging. It does not include the use of the product by the consumer (e.g. cooking or throwing away). 
 
 ### 11. What happens if we cannot determine or gather the data asked for in the questionnaire for the score calculation? 
 In case of missing data, our science team makes assumptions, which are communicated accordingly when the results are sent out. Basically, the more complete and accurate the data, the more accurate our calculation will be. 
 
 ### 12. Are there other requirements for the cooperation for an Eaternity Score? 
-
 There are no prerequisites besides the willingness to gather the necessary information for a calculation. Our calculation allows companies in the first step to understand how big their ecological footprint is and to identify possible drivers. Especially in case of a bad rating, producers are motivated to improve it. Since we update the calculation on request and at least annually, these improvements are always included in the new assessment.
 
 
@@ -94,7 +93,7 @@ CO₂ equivalents (CO₂) are a unit of measurement to standardise the climate i
 
 ### 16. Can you provide more scientific resources or directly the explained methodology of Eaternity for diverse products?
 
-With the link you will get an overview of [Eaternity's references](https://eaternity.org/assets/edb/EDB-References-current.pdf) We cannot provide details on the calculations of the life cycle assessments. For a consulting fee of xy per hour of peer review, we will be happy to review your academic journal articles and advise you on their methods.
+With the link you will get an overview of [Eaternity's references](https://eaternity.org/assets/edb/EDB-References-current.pdf). We cannot provide details on our clients calculations of the life cycle assessments, as they are per agreement under disclosure. For a consulting fee of 145€ per hour, we will be happy to review your academic journal articles and advise you on their methods.
 
 
 
