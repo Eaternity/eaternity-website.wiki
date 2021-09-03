@@ -1,8 +1,10 @@
-# Questions regarding the Eaternity App
+#FAQ
+
+## Questions regarding the Eaternity App
 ### 1. How do I get access to CO₂ data from food products?
  
 You can register for a 30-days free trial for our Eaternity app [here](https://app.eaternity.ch/register). There you can review and calculate the footprints of different products. 
-You can also download the [Codecheck app](https://www.codecheck.info/) on your phone, scan the barcode of different food products and then receive the climate score of the product.
+You can also download the [Codecheck app](https://www.codecheck.info/) on your phone, scan the barcode of different food products and then receive the climate score of some products.
 
 ### 2. How accurate are the CO₂ calculations in the app?
  
@@ -10,11 +12,11 @@ The app obtains its data from the [Eaternity database](https://eaternity.org/foo
  
 ### 3. What is the difference between the values in the Eaternity App and the Eaternity Score?
  
-The Eaternity Score is more accurate than the values in the app as it displays the emission data of the production and transportation steps of a specific food product by a specific food manufacturer. 
+The Eaternity Score is more accurate than the values in the Eaternity App. The Eaternity Score is a full scope 3 lifecycle assessment including all steps of processing as detailed as any provided data from the specific food manufacturer. In general we spend 2-3 weeks per assessment and do not commission a peer review.
 
 ### 4. Do you have global data? How can I select data for a specific country? 
 
-We have global data. The majority of our data was conducted in the following countries: Switzerland, Germany, UK. It is possible to select a specific country of origin in the app. For this you may configure a product once you have it listed in a recipe. 
+We have global data. Yet, the majority of our data was researched in the following countries: Switzerland, Germany, UK. Also it is possible to select a specific country of origin in the app for each ingredient. For this you may configure a product once you have it listed in a recipe. 
 
  
 ### 5. Is there a cancellation period for the free trial license? Do I have to cancel actively?
@@ -22,40 +24,37 @@ We have global data. The majority of our data was conducted in the following cou
 The 30-day free trial of the Personal license expires automatically after the 30 days. No further steps are required for the cancellation. No costs occur without actively redeeming a new license.
 
 
-
-
-# Questions regarding Eaternity Gastro 
+## Questions regarding Eaternity Gastro 
 
 ### 6. Who can use Eaternity Gastro and what are the basic requirements for a direct connection (API) to our system? 
 
-Eaternity Gastro is our solution for restaurateurs and restaurants to measure and communicate the environmental impact of processed food to their customers. 
-By connecting your merchandise management system directly to our system and the EDB, we provide you directly with the environmental scores of your menus and products. Here you can find a list of Software partners
+Eaternity Gastro is our solution for chefs and restaurants to measure and communicate the environmental impact of their meals and food to their guests. 
+By connecting your merchandise management system directly to our system and the EDB, we provide you directly with the environmental scores of your menus and products. Here you can find a list of [software partners](https://eaternity.org/app/partners).
 
 ### 7. What are the benefits of Eaternity Gastro? How much can caterers reduce their emissions?
 
-The goal is that food providers can measure and reduce their emissions. Furthermore, they create climate transparency, as they give their guests the chance to make environmentally friendly consumption decisions. By analysing the menus, system caterers such as Swiss Re or the City of Zurich were able to reduce their emissions in this area by almost 30% compared to the previous values within the first six months.
+The goal is that food providers can measure and reduce their emissions. Furthermore, they create climate transparency, as they give their guests the chance to make environmentally friendly consumption decisions. By analysing the menus, system caterers such as Swiss Re or the City of Zurich were able to reduce their emissions in this area by 20% compared to the previous values within the first two months.
 
 ### 8. How much does a direct connection to the Eaternity database cost (enterprise license)? 
 
-If you work with one of our software partners, the cost of a license per team is 169 euros per month. If you are working with another ERP system, the connection costs will be approximately 10'000 Euro, which will be split between the parties.  
+If you work with one of our software partners, the cost of a license per team is 169 euros per month. If you are working with another ERP system, the connection costs for the setup will be approximately 10'000 Euro once, which will be split between parties.  
 
 ### 9. What are the differences between the Professional and Enterprise license? Which makes more sense for whom? 
 
 **Professional:**
 The Professional license is useful for individual, small restaurants. It makes sense if they do not have as many new menus as a restaurant that serves a different menu every day. The following advantages and disadvantages should support in the decision to obtain a professional license:
-**Advantages**: Access is for multiple people. You can calculate unlimited food (15 new per month) and recipes and can communicate the values as you like guests. The location and origin of food can be configured. 
+**Advantages**: Access is for multiple people. You can calculate unlimited food items (15 new per month) and recipes and can communicate the values as you like guests. The location and origin of food can be configured. 
 **Disadvantages**: No direct support from Eaternity is possible (except for communication). Due to the manual calculation, there is a corresponding effort on your side.
 
 **Enterprise:**
 The Enterprise license is especially suitable for caterers, company caterers and restaurant complexes. The following advantages and disadvantages should support you in your decision:
-Advantages: You have direct access to the Eaternity database through an interface (API) with your merchandise management software and benefit from direct support from our IT team.
-Disadvantages: There are additional costs for the use of the enterprise resource planning system. If there is no interface with your software partner, it must be established first: Costs of 10'000 €. 
+**Advantages:** You have direct access to the Eaternity database through an interface (API) with your merchandise management software and benefit from direct support from our IT team.
+**Disadvantages:** There are additional costs for the use of the enterprise resource planning system. If there is no interface with your software partner, it must be established first: Costs of 10'000 €. 
 View a list of our current software partners [here](https://eaternity.org/app/partners). 
 
 
+## Questions regarding the Eaternity Score
 
-
-# Questions regarding the Eaternity Score
 ### 10. What is included in the CO₂ assessment, what is not part of it?
 When determining the CO₂ footprint of food, we work with standardized questionnaires that record the CO₂ emissions of the product from the production to the landfill. This therefore includes cultivation & production of the ingredients, production processes, transport, storage as well as production & disposal of the packaging. It does not include the use of the product by the consumer (e.g. cooking or throwing away).
 
@@ -69,7 +68,7 @@ There are no prerequisites besides the willingness to gather the necessary infor
 
 
 
-# Questions regarding the methodology
+## Questions regarding the methodology
 
 ### 13. How are the CO₂-emissions of food products calculated?
 
@@ -101,7 +100,7 @@ With the link you will get an overview of [Eaternity's references](https://eater
 
 
 
-# Collaboration?
+## Collaboration?
 
 ### 17. Does Eaternity share access to their database with start-ups and non-profit oriented organisations?
 To access our database via API you can purchase a yearly license of the Enterprise plan. The price for the access amounts to 2'028€ per year. You can find more technical information on our API on this page. If you choose to purchase the API key, we will provide direct support via Slack.
@@ -110,6 +109,6 @@ To access our database via API you can purchase a yearly license of the Enterpri
 
 
 
-# Join the team
+## Join the team
 ### 18. Does Eaternity offer internships?
 Yes, we regularly offer internships in Sales and Business Development for a duration of six months or more. We look forward to receiving your application at mail@eaternity.ch.
