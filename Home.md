@@ -93,9 +93,9 @@ With a CO₂ value of 85 g CO₂ / 100g for whole grains - we get 685 g CO₂/da
 CO₂ equivalents (CO₂) are a unit of measurement to standardise the climate impact of the different greenhouse gases. The effect of methane on the climate is 28 times greater than CO₂ and can be expressed in CO₂ equivalents (CO₂).
 
 
-### 16. Can you provide more scientific resources or directly the explained methodology of Eaternity for diverse projects?
+### 16. Can you provide more scientific resources or directly the explained methodology of Eaternity for diverse products?
 
-With the link you will get an overview of Eaternity'y references. We cannot provide details on the calculations of the life cycle assessments. For a consulting fee of xy per hour of peer review, we will be happy to review your academic journal articles and advise you on their methods.
+With the link you will get an overview of [Eaternity's references](https://eaternity.org/assets/edb/EDB-References-current.pdf) We cannot provide details on the calculations of the life cycle assessments. For a consulting fee of xy per hour of peer review, we will be happy to review your academic journal articles and advise you on their methods.
 
 
 
