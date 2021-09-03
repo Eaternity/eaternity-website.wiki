@@ -41,12 +41,12 @@ If you work with one of our software partners, the cost of a license per team is
 
 ### 9. What are the differences between the Professional and Enterprise license? Which makes more sense for whom? 
 
-Professional
+**Professional:**
 The Professional license is useful for individual, small restaurants. It makes sense if they do not have as many new menus as a restaurant that serves a different menu every day. The following advantages and disadvantages should support in the decision to obtain a professional license:
 **Advantages**: Access is for multiple people. You can calculate unlimited food (15 new per month) and recipes and can communicate the values as you like guests. The location and origin of food can be configured. 
 **Disadvantages**: No direct support from Eaternity is possible (except for communication). Due to the manual calculation, there is a corresponding effort on your side.
 
-Enterprise
+**Enterprise:**
 The Enterprise license is especially suitable for caterers, company caterers and restaurant complexes. The following advantages and disadvantages should support you in your decision:
 Advantages: You have direct access to the Eaternity database through an interface (API) with your merchandise management software and benefit from direct support from our IT team.
 Disadvantages: There are additional costs for the use of the enterprise resource planning system. If there is no interface with your software partner, it must be established first: Costs of 10'000 €. 
