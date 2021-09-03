@@ -69,7 +69,7 @@ There are no prerequisites besides the willingness to gather the necessary infor
 
 
 
-# Questions regarding the Methodologies
+# Questions regarding the methodology
 
 ### 13. How are the CO₂-emissions of food products calculated?
 
