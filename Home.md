@@ -102,7 +102,7 @@ With the link you will get an overview of [Eaternity's references](https://eater
 ## Collaboration?
 
 ### 17. Does Eaternity share access to their database with start-ups and non-profit oriented organisations?
-To access our database via API you can purchase a yearly license of the Enterprise plan. The price for the access amounts to 2'028€ per year. You can find more technical information on our API on this page. If you choose to purchase the API key, we will provide direct support via Slack.
+To access our database via API you can purchase a yearly license of the Enterprise plan. The price for the access amounts to 2'028€ per year. You can find more technical information on our API on this page. If you choose to purchase the API key, we will provide direct support via Slack [here](https://eaternity-edb-api-slack-invite.herokuapp.com).
 
 
 
@@ -110,4 +110,4 @@ To access our database via API you can purchase a yearly license of the Enterpri
 
 ## Join the team
 ### 18. Does Eaternity offer internships?
-Yes, we regularly offer internships in Sales and Business Development for a duration of six months or more. We look forward to receiving your application at mail@eaternity.ch.
+Yes, we regularly offer internships in sales and business development for a duration of around six months. We look forward to receiving your application at mail@eaternity.ch.
