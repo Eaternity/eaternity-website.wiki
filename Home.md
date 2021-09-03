@@ -75,7 +75,7 @@ There are no prerequisites besides the willingness to gather the necessary infor
 
 The scientific discipline which calculates the CO₂-emissions of a products is called Life Cycle Analysis (LCA). This is a quantitative analysis of the environmental impact caused in the production over the entire life cycle of the product, from farm to fork. Usually, a product passes through six phases: Agricultural production, transportation and distribution, further processing, use (consumption), and disposal of the product's packaging and any leftovers. LCAs highlight which phases of a product‘s life cycle have the greatest potential to become more CO₂ efficient.In our diet, most CO₂ emissions occur in the agricultural phase.
 
-You can find an example of the calculation of a saddle steak on our website.
+You can find an example of the calculation of a saddle steak on our [website](https://eaternity.org/foodprint/database).
 
 
 ### 14. Can a fair comparison be made between the CO₂ emissions of different food products?
