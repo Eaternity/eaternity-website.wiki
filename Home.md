@@ -108,6 +108,14 @@ To access our database via API you can purchase a yearly license of the Enterpri
 
 
 
-## Join the team
-### 18. Does Eaternity offer internships?
+## About Eaternity
+
+### 18. Does Eaternity has a long term strategy?
+
+We want to build an environmental operating system to accelarate the transition towards a sustainable food future. Check out our [master plan](https://github.com/Eaternity/eaternity-website/wiki/Eaternity-Master-Plan).
+
+
+### 19. Does Eaternity offer internships?
 Yes, we regularly offer internships in sales and business development for a duration of around six months. We look forward to receiving your application at mail@eaternity.ch.
+
+
