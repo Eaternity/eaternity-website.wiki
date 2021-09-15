@@ -85,6 +85,8 @@ To evaluate the foods, we compare the ratio between the CO₂ value and the dail
 An example: 100 g of whole grain cereals contain 10 g of proteins, 7 g of fats, 1434 KJ, 16 g of water, 84 g of dry weight. Thus, the daily requirement of 100 g whole grain cereals is: (10 g / 50 g + 7 g / 66 g + (1434 kJ - 17 kJ/g x 10 g - 37 kJ/g x 7 g) / 6000 KJ + 16 g / 2500 g + 84 g / 600 g) / 5 = 0.124
 With a CO₂ value of 85 g CO₂ / 100g for whole grains - we get 685 g CO₂/daily requirement share. This again performs better than 74% of all our products.
 
+For more information and the rating explanation visit [this site](https://github.com/Eaternity/eaternity-website/wiki/Daily-Requirement-Unit-(DRU)-Documentation-(for-rating-CO2-and-Water)).
+
 
 ### 15. What is the difference between CO₂ emissions and CO₂ equivalents?
 
