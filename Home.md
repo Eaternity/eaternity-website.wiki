@@ -33,7 +33,7 @@ By connecting your merchandise management system directly to our system and the 
 
 ### 7. What are the benefits of Eaternity Gastro? How much can caterers reduce their emissions?
 
-The goal is that food providers can measure and reduce their emissions. Furthermore, they create climate transparency, as they give their guests the chance to make environmentally friendly consumption decisions. By analysing the menus, system caterers such as Swiss Re or the City of Zurich were able to reduce their emissions in this area by 20% compared to the previous values within the first two months.
+The goal is that food providers can measure and reduce their emissions (click here to see how we [measure](https://github.com/Eaternity/eaternity-website/wiki/Improvement-percentage-calculation) and [communicate](https://github.com/Eaternity/eaternity-website/wiki/Category-comparisons-in-the-PDF-report) the improvement). Furthermore, they create climate transparency, as they give their guests the chance to make environmentally friendly consumption decisions. By analysing the menus, system caterers such as Swiss Re or the City of Zurich were able to reduce their emissions in this area by 20% compared to the previous values within the first two months.
 
 ### 8. How much does a direct connection to the Eaternity database cost (enterprise license)? 
 
