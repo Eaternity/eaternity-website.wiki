@@ -1,4 +1,4 @@
-Eaternity has a special way we give ratings for the CO₂ values provided on ingredients, recipes and reports. The biggest benefit is that every portion, no matter how big or small it is, can now be awarded being climate-friendly.
+Eaternity has a special way to give ratings for the CO₂ values provided on ingredients, recipes and reports. The biggest benefit is that every portion, no matter how big or small it is, can now be awarded being climate-friendly.
 
 This has important implications, as we can give a climate-friendly award for buffets, side-dishes or even snacks and food products. This means, we can apply what we are doing to many businesses. Also the overall restaurant comparison is fair. 
 
