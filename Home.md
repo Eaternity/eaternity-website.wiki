@@ -1,3 +1,4 @@
+# FAQ
 ## Questions regarding the Eaternity App
 **1. How do I get access to CO₂ data from food products?**
  
