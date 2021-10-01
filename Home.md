@@ -1,45 +1,45 @@
 # FAQ
 
 ## Questions regarding the Eaternity App
-#### 1. How do I get access to CO₂ data from food products?
+**1. How do I get access to CO₂ data from food products?**
  
 You can register for a 30-days free trial for our Eaternity app [here](https://app.eaternity.ch/register). There you can review and calculate the footprints of different products. 
 You can also download the [Codecheck app](https://www.codecheck.info/) on your phone, scan the barcode of different food products and then receive the climate score of some products.
 
-### 2. How accurate are the CO₂ calculations in the app?
+**2. How accurate are the CO₂ calculations in the app?**
  
 The app obtains its data from the [Eaternity database](https://eaternity.org/foodprint/database). The data is maintained, reviewed and regularly updated by scientists from various institutions (check out our [reference list](https://eaternity.org/assets/edb/EDB-References-current.pdf)).
  
-### 3. What is the difference between the values in the Eaternity App and the Eaternity Score?
+**3. What is the difference between the values in the Eaternity App and the Eaternity Score?**
  
 The Eaternity Score is more accurate than the values in the Eaternity App. The Eaternity Score is a full scope 3 lifecycle assessment including all steps of processing as detailed as any provided data from the specific food manufacturer. In general we spend 2-3 weeks per assessment and do not commission a peer review.
 
-### 4. Do you have global data? How can I select data for a specific country? 
+**4. Do you have global data? How can I select data for a specific country? **
 
 We have global data. Yet, the majority of our data was researched in the following countries: Switzerland, Germany, UK. Also it is possible to select a specific country of origin in the app for each ingredient. For this you may configure a product once you have it listed in a recipe. 
 
  
-### 5. Is there a cancellation period for the free trial license? Do I have to cancel actively?
+**5. Is there a cancellation period for the free trial license? Do I have to cancel actively?**
 
 The 30-day free trial of the Personal license expires automatically after the 30 days. No further steps are required for the cancellation. No costs occur without actively redeeming a new license.
 
 
 ## Questions regarding Eaternity Gastro 
 
-### 6. Who can use Eaternity Gastro and what are the basic requirements for a direct connection (API) to our system? 
+**6. Who can use Eaternity Gastro and what are the basic requirements for a direct connection (API) to our system?**
 
 Eaternity Gastro is our solution for chefs and restaurants to measure and communicate the environmental impact of their meals and food to their guests. 
 By connecting your merchandise management system directly to our system and the EDB, we provide you directly with the environmental scores of your menus and products. Here you can find a list of [software partners](https://eaternity.org/app/partners).
 
-### 7. What are the benefits of Eaternity Gastro? How much can caterers reduce their emissions?
+**7. What are the benefits of Eaternity Gastro? How much can caterers reduce their emissions?**
 
 The goal is that food providers can measure and reduce their emissions (click here to see how we [measure](https://github.com/Eaternity/eaternity-website/wiki/Improvement-percentage-calculation) and [communicate](https://github.com/Eaternity/eaternity-website/wiki/Category-comparisons-in-the-PDF-report) the improvement). Furthermore, they create climate transparency, as they give their guests the chance to make environmentally friendly consumption decisions. By analysing the menus, system caterers such as Swiss Re or the City of Zurich were able to reduce their emissions in this area by 20% compared to the previous values within the first two months.
 
-### 8. How much does a direct connection to the Eaternity database cost (enterprise license)? 
+**8. How much does a direct connection to the Eaternity database cost (enterprise license)? **
 
 If you work with one of our software partners, the cost of a license per team is 169 euros per month. If you are working with another ERP system, the connection costs for the setup will be approximately 10'000 Euro once, which will be split between parties.  
 
-### 9. What are the differences between the Professional and Enterprise license? Which makes more sense for whom? 
+**9. What are the differences between the Professional and Enterprise license? Which makes more sense for whom? **
 
 **Professional:**
 The Professional license is useful for individual, small restaurants. It makes sense if they do not have as many new menus as a restaurant that serves a different menu every day. The following advantages and disadvantages should support in the decision to obtain a professional license:
@@ -55,13 +55,15 @@ View a list of our current software partners [here](https://eaternity.org/app/pa
 
 ## Questions regarding the Eaternity Score
 
-### 10. What is included in the CO₂ assessment, what is not part of it?
+**10. What is included in the CO₂ assessment, what is not part of it?**
 When determining the CO₂ footprint of food, we work with tailored questionnaires that record the CO₂ emissions of the product from the cradle to gate. This includes cultivation & production of the ingredients, production processes, transport, storage as well as production & disposal of the packaging. It does not include the use of the product by the consumer (e.g. cooking or throwing away). 
 
-### 11. What happens if we cannot determine or gather the data asked for in the questionnaire for the score calculation? 
+**11. What happens if we cannot determine or gather the data asked for in the questionnaire for the score calculation?**
+
 In case of missing data, our science team makes assumptions, which are communicated accordingly when the results are sent out. Basically, the more complete and accurate the data, the more accurate our calculation will be. 
 
-### 12. Are there other requirements for the cooperation for an Eaternity Score? 
+**12. Are there other requirements for the cooperation for an Eaternity Score?**
+
 There are no prerequisites besides the willingness to gather the necessary information for a calculation. Our calculation allows companies in the first step to understand how big their ecological footprint is and to identify possible drivers. Especially in case of a bad rating, producers are motivated to improve it. Since we update the calculation on request and at least annually, these improvements are always included in the new assessment.
 
 
@@ -69,14 +71,14 @@ There are no prerequisites besides the willingness to gather the necessary infor
 
 ## Questions regarding the methodology
 
-### 13. How are the CO₂-emissions of food products calculated?
+**13. How are the CO₂-emissions of food products calculated?**
 
 The scientific discipline which calculates the CO₂-emissions of a products is called Life Cycle Analysis (LCA). This is a quantitative analysis of the environmental impact caused in the production over the entire life cycle of the product, from farm to fork. Usually, a product passes through six phases: Agricultural production, transportation and distribution, further processing, use (consumption), and disposal of the product's packaging and any leftovers. LCAs highlight which phases of a product‘s life cycle have the greatest potential to become more CO₂ efficient.In our diet, most CO₂ emissions occur in the agricultural phase.
 
 You can find an example of the calculation of a saddle steak on our [website](https://eaternity.org/foodprint/database).
 
 
-### 14. Can a fair comparison be made between the CO₂ emissions of different food products?
+**14. Can a fair comparison be made between the CO₂ emissions of different food products?**
 
 To ensure a fair comparison between foods, all CO₂ values are given in CO₂ equivalents for a comparable amount of the product that covers ⅓ of the normal daily requirement. This classification takes into account the nutrients and weight of the food. Thus, for each food we look at what proportion it meets the normal daily requirement of proteins (50 g), fats (66 g), energy (2000 kcal), water (2500 g) and dry weight (600 g) and calculate a uniform quantity from this: the daily requirement proportion. 
 
@@ -88,12 +90,12 @@ With a CO₂ value of 85 g CO₂ / 100g for whole grains - we get 685 g CO₂/da
 For more information and the rating explanation visit [this site](https://github.com/Eaternity/eaternity-website/wiki/Daily-Requirement-Unit-(DRU)-Documentation-(for-rating-CO2-and-Water)).
 
 
-### 15. What is the difference between CO₂ emissions and CO₂ equivalents?
+**15. What is the difference between CO₂ emissions and CO₂ equivalents?**
 
 CO₂ equivalents (CO₂) are a unit of measurement to standardise the climate impact of the different greenhouse gases. The effect of methane on the climate is 28 times greater than CO₂ and can be expressed in CO₂ equivalents (CO₂).
 
 
-### 16. Can you provide more scientific resources or directly the explained methodology of Eaternity for diverse products?
+**16. Can you provide more scientific resources or directly the explained methodology of Eaternity for diverse products?**
 
 With the link you will get an overview of [Eaternity's references](https://eaternity.org/assets/edb/EDB-References-current.pdf). We cannot provide details on our clients calculations of the life cycle assessments, as they are per agreement under disclosure. For a consulting fee of 145€ per hour, we will be happy to review your academic journal articles and advise you on their methods.
 
@@ -103,7 +105,8 @@ With the link you will get an overview of [Eaternity's references](https://eater
 
 ## Collaboration?
 
-### 17. Does Eaternity share access to their database with start-ups and non-profit oriented organisations?
+**17. Does Eaternity share access to their database with start-ups and non-profit oriented organisations?**
+
 To access our database via API you can purchase a yearly license of the Enterprise plan. The price for the access amounts to 2'028€ per year. You can find more technical information on our API on this page. If you choose to purchase the API key, we will provide direct support via Slack [here](https://eaternity-edb-api-slack-invite.herokuapp.com).
 
 
@@ -112,12 +115,12 @@ To access our database via API you can purchase a yearly license of the Enterpri
 
 ## About Eaternity
 
-### 18. Does Eaternity has a long term strategy?
+**18. Does Eaternity has a long term strategy?**
 
 We want to build an environmental operating system to accelarate the transition towards a sustainable food future. Check out our [master plan](https://github.com/Eaternity/eaternity-website/wiki/Eaternity-Master-Plan).
 
 
-### 19. Does Eaternity offer internships?
-Yes, we regularly offer internships in sales and business development for a duration of around six months. We look forward to receiving your application at mail@eaternity.ch.
+**19. Does Eaternity offer internships?**
 
+Yes, we regularly offer internships in sales and business development for a duration of around six months. We look forward to receiving your application at mail@eaternity.ch.
 
