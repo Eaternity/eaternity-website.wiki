@@ -1,7 +1,7 @@
 # FAQ
 
 ## Questions regarding the Eaternity App
-### 1. How do I get access to CO₂ data from food products?
+#### 1. How do I get access to CO₂ data from food products?
  
 You can register for a 30-days free trial for our Eaternity app [here](https://app.eaternity.ch/register). There you can review and calculate the footprints of different products. 
 You can also download the [Codecheck app](https://www.codecheck.info/) on your phone, scan the barcode of different food products and then receive the climate score of some products.
