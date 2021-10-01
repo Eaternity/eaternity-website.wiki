@@ -14,7 +14,7 @@ The app obtains its data from the [Eaternity database](https://eaternity.org/foo
  
 The Eaternity Score is more accurate than the values in the Eaternity App. The Eaternity Score is a full scope 3 lifecycle assessment including all steps of processing as detailed as any provided data from the specific food manufacturer. In general we spend 2-3 weeks per assessment and do not commission a peer review.
 
-**4. Do you have global data? How can I select data for a specific country? **
+**4. Do you have global data? How can I select data for a specific country?**
 
 We have global data. Yet, the majority of our data was researched in the following countries: Switzerland, Germany, UK. Also it is possible to select a specific country of origin in the app for each ingredient. For this you may configure a product once you have it listed in a recipe. 
 
@@ -35,11 +35,11 @@ By connecting your merchandise management system directly to our system and the 
 
 The goal is that food providers can measure and reduce their emissions (click here to see how we [measure](https://github.com/Eaternity/eaternity-website/wiki/Improvement-percentage-calculation) and [communicate](https://github.com/Eaternity/eaternity-website/wiki/Category-comparisons-in-the-PDF-report) the improvement). Furthermore, they create climate transparency, as they give their guests the chance to make environmentally friendly consumption decisions. By analysing the menus, system caterers such as Swiss Re or the City of Zurich were able to reduce their emissions in this area by 20% compared to the previous values within the first two months.
 
-**8. How much does a direct connection to the Eaternity database cost (enterprise license)? **
+**8. How much does a direct connection to the Eaternity database cost (enterprise license)?**
 
 If you work with one of our software partners, the cost of a license per team is 169 euros per month. If you are working with another ERP system, the connection costs for the setup will be approximately 10'000 Euro once, which will be split between parties.  
 
-**9. What are the differences between the Professional and Enterprise license? Which makes more sense for whom? **
+**9. What are the differences between the Professional and Enterprise license? Which makes more sense for whom?**
 
 **Professional:**
 The Professional license is useful for individual, small restaurants. It makes sense if they do not have as many new menus as a restaurant that serves a different menu every day. The following advantages and disadvantages should support in the decision to obtain a professional license:
