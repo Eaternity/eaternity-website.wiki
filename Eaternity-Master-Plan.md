@@ -1,4 +1,4 @@
-Eaternity's idea is "**Accelerating the World's Transition to a Sustainable Food System.**"
+Eaternity's goal is "**Accelerating the World's Transition to a Sustainable Food System.**"
 
 `i.e. Basically, we ask ourselves the question of the fastest way to a sustainable food system. From the analysis of this goal In the context of the market, our assets and opportunities, the following master plan emerges:`
 
