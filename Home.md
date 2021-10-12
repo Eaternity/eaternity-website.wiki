@@ -114,7 +114,7 @@ To access our database via API you can purchase a yearly license of the Enterpri
 
 ## About Eaternity
 
-**18. Does Eaternity has a long term strategy?**
+**18. Does Eaternity have a long term strategy?**
 
 We want to build an environmental operating system to accelarate the transition towards a sustainable food future. Check out our [master plan](https://github.com/Eaternity/eaternity-website/wiki/Eaternity-Master-Plan).
 
