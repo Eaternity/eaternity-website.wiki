@@ -13,4 +13,4 @@ In this example, consuming this food would reduce 1389 g CO₂eq. For the best f
 
 ![Savings per product](https://eaternity.org/img/professional/savings-report.jpg)
 
-The result show us how much CO₂ we actually save by consuming the food by its specified amount.
+The result shows us how much CO₂ we actually save by consuming the food by its specified amount.
