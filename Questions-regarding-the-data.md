@@ -1,4 +1,4 @@
-**1. Why is veal more CO2 intense than beef?
+**1. Why is veal more CO2 intense than beef?**
 
 
 The veal originates from calves, the beef from grown cattle. The slaughter weight and the proportion of meat without bones are proportionally about the same for both. But, since cattle have much more weight, the resources and emissions are allocated accordingly to 1 kg of meat.
