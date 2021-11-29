@@ -99,37 +99,22 @@ CO₂ equivalents (CO₂) are a unit of measurement to standardise the climate i
 With the link you will get an overview of [Eaternity's references](https://eaternity.org/assets/edb/EDB-References-current.pdf). We cannot provide details on our clients calculations of the life cycle assessments, as they are per agreement under disclosure. For a consulting fee of 145€ per hour, we will be happy to review your academic journal articles and advise you on their methods.
 
 
-## Questions regarding the data
-
-**17.  Why is veal more CO2 intense than beef?
-
-The veal originates from calves, the beef from grown cattle. The slaughter weight and the proportion of meat without bones are proportionally about the same for both. But, since cattle have much more weight, the resources and emissions are allocated accordingly to 1 kg of meat.
-Domestic calf fattening is mainly using surplus milk from dairy farming and by-products from milk processing in combination with rearing feed. This is also counted.
-
-The share of milk is much higher for calves. With organic fattening, 56.7 % of the emissions are due to milk in the feeders. In IP* fattening, which feeds milk powder in addition to milk, the emissions contribute 72.4 % to the total emissions. Another relatively large share of the emissions is because the calf, which is about one month old, entering fattening from dairy farming.
-The longer lifespan of the cattle and the associated longer feeding period leads to much direct animal emissions. For IP cattle, the share is 47.8 %. For organic cattle, due to the roughage-based feeding, 60.6 % of the emissions.
-
-*IP = swiss standard for integrated production
-
 
 ## Collaboration?
 
-**18. Does Eaternity share access to their database with start-ups and non-profit oriented organisations?**
+**17. Does Eaternity share access to their database with start-ups and non-profit oriented organisations?**
 
 To access our database via API you can purchase a yearly license of the Enterprise plan. The price for the access amounts to 2'028€ per year. You can find more technical information on our API on this page. If you choose to purchase the API key, we will provide direct support via Slack [here](https://eaternity-edb-api-slack-invite.herokuapp.com).
 
 
-
-
-
 ## About Eaternity
 
-**19. Does Eaternity have a long term strategy?**
+**18. Does Eaternity have a long term strategy?**
 
 We want to build an environmental operating system to accelarate the transition towards a sustainable food future. Check out our [master plan](https://github.com/Eaternity/eaternity-website/wiki/Eaternity-Master-Plan).
 
 
-**20. Does Eaternity offer internships?**
+**19. Does Eaternity offer internships?**
 
 Yes, we regularly offer internships in sales and business development for a duration of around six months. We look forward to receiving your application at mail@eaternity.ch.
 
