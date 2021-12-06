@@ -66,7 +66,15 @@ In case of missing data, our science team makes assumptions, which are communica
 There are no prerequisites besides the willingness to gather the necessary information for a calculation. Our calculation allows companies in the first step to understand how big their ecological footprint is and to identify possible drivers. Especially in case of a bad rating, producers are motivated to improve it. Since we update the calculation on request and at least annually, these improvements are always included in the new assessment.
 
 
+## Questions regarding the Eaternity Lean
 
+The life cycle assessment of food is still associated with a relatively large amount of effort, if you want to do it well.
+
+So far, this allows us to calculate single products exactly (3500€ per product), or whole restaurants (with 1-2000 items) a bit more roughly (2028€ per restaurant).
+
+For the application in direct cooperation with trading companies (retail, wholesalers, or e.g. you), we are in the process of extending our system even more efficiently to enable accurate calculations for many products. The product we call "Eaternity Lean", and we are still looking how to finance the necessary development for it.
+
+I.e. in a nutshell, we can't offer you anything ready and packaged here yet. It would need like a pilot framework. How do you see your possibilities here?
 
 ## Questions regarding the methodology
 
