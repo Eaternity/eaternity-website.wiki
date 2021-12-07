@@ -69,12 +69,21 @@ There are no prerequisites besides the willingness to gather the necessary infor
 ## Questions regarding the Eaternity Lean
 
 The life cycle assessment of food is still associated with a relatively large amount of effort, if you want to do it well.
-
-So far, this allows us to calculate single products exactly (3500€ per product), or whole restaurants (with 1-2000 items) a bit more roughly (2028€ per restaurant).
+So far, this allows us to calculate single products exactly (Eaternity Score: 3500€ per product), or whole restaurants (Eaternity Gastro: with 1-2000 items) a bit more roughly (2028€ per restaurant).
 
 For the application in direct cooperation with trading companies (retail, wholesalers, or e.g. you), we are in the process of extending our system even more efficiently to enable accurate calculations for many products. The product we call "Eaternity Lean", and we are still looking how to finance the necessary development for it.
 
-I.e. in a nutshell, we can't offer you anything ready and packaged here yet. It would need like a pilot framework. How do you see your possibilities here?
+In a nutshell, we can't offer anything ready and packaged here yet. It would need like a pilot framework.
+
+This Product includes:
+Eaternity Lean calculation of CO2eq in grams and scarce water in litres. Rating vs. average. Indicators on animal welfare and rainforest deforestation. 
+Remarks:
+- Support in communication / marketing / concept development / analysis and explanation is up to 6 hours included.
+- Calculations are made on the basis of machine-readable data provided by the customor. There 1 data import and 1 data export are included.
+- Provision of 2 comparisons for illustrations and Preparation of the data for communication.
+
+The price per product starts at 120€, with quantitiy discount up to 75% for the calculation of 10'000 products.
+
 
 ## Questions regarding the methodology
 
