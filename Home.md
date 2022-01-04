@@ -17,10 +17,18 @@ The Eaternity Score is more accurate than the values in the Eaternity App. The E
 
 We have global data. Yet, the majority of our data was researched in the following countries: Switzerland, Germany, UK. Also it is possible to select a specific country of origin in the app for each ingredient. For this you may configure a product once you have it listed in a recipe. 
 
- 
 **5. Is there a cancellation period for the free trial license? Do I have to cancel actively?**
 
 The 30-day free trial of the Personal license expires automatically after the 30 days. No further steps are required for the cancellation. No costs occur without actively redeeming a new license.
+
+**Possible causes for error message: Network error**
+* Bad internet connection
+* Wrong browser: Chrome is best
+* First login always 1x
+* Several logins: if user is logged in at the same time at another PC/tab or another user in the same restaurant
+* If more than 255 characters are used in the ingredients
+* Programs that delete browser cookies (e.g. Antivir, CCleaner, or similar).
+
 
 
 ## Questions regarding Eaternity Gastro 
