@@ -1,4 +1,4 @@
-Certain metrics for food products that we consume, such as its water scarcity rating or CO₂ emissions, are only valuable when compared to our current population statistic. Only then we understand if we actually improve the situation. And by how much.
+Certain metrics for food products that we consume, such as that food's water scarcity rating or CO₂ emissions, are only valuable when compared to our current population statistic. Only then can we understand if we actually improve the situation. And by how much.
 
 To derive this current population consumption statistic, we make use of the many calculations that we have done over the last 10 years. When combining those calculations with the sales statistics that we have collected for meals and products, we are then able to calculate a weighted average that acknowledges that some foods are eaten more often than others.
 
