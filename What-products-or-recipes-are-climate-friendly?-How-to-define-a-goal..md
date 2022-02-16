@@ -1,7 +1,7 @@
 ### Definition of "climate friendly"
-According to  Crippa, M., Solazzo, E., Guizzardi, D., Monforti-Ferrario, F., Tubiello, F. N. & Leip A. (2021). Food systems are responsible for a third of global anthropogenic GHG emissions. [Nature Publication](https://www.nature.com/articles/s43016-021-00225-9 )
+According to  Crippa, M., Solazzo, E., Guizzardi, D., Monforti-Ferrario, F., Tubiello, F. N. & Leip A. (2021). Food systems are responsible for **a third of global anthropogenic GHG emissions**. [Nature Publication](https://www.nature.com/articles/s43016-021-00225-9 )
 
-Calculated from the Lancet Commission, IPCC and Vermeulen current emissions from the food system are between 10 - 16Gt. The reduction whole food supply chain that is needed to reach our climate goals are:  50 - 64%
+Calculated from the Lancet Commission, IPCC and Vermeulen current emissions from the food system are between 10 - 16Gt. The reduction whole food supply chain that is needed to reach our climate goals are:  **50 - 64%**
 
 Accordingly we define any meal that is 50% below the our current emissions as "climate friendly". We expect Europe to reach this target within the next 12 years. Hence pioneering products and restaurant should aim to reduce 50% of their emissions in the next 2-3 years. Already today everyone can provide a climate friendly option.
 
