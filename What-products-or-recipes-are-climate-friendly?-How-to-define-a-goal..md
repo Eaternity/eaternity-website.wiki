@@ -15,9 +15,7 @@ It relies on calculating the total CO₂, as well as the total amount of food in
 [Daily Requirement Unit (DRU) Documentation (for rating CO2 and Water)](https://github.com/Eaternity/eaternity-website/wiki/Daily-Requirement-Unit-(DRU)-Documentation-(for-rating-CO2-and-Water))
 
 ### Comparison
-Based on the comparison we can now clearly determine for each product, recipe, restaurant or any collection of foods the respective ratio and compare it with the average. The percentage - how much it is better - is used by Eaternity across the board to label meals as climate friendly. Or not. The formula you find here:
-
-[Improvement percentage calculation](https://github.com/Eaternity/eaternity-website/wiki/Improvement-percentage-calculation)
+Based on the comparison we can now clearly determine for each product, recipe, restaurant or any collection of foods the respective ratio and compare it with the average. The percentage - how much it is better - is used by Eaternity across the board to label meals as climate friendly. Or not. The formula you find here: [Improvement percentage calculation](https://github.com/Eaternity/eaternity-website/wiki/Improvement-percentage-calculation)
 
 You can find a documentation for the different thresholds of the more granular Eaternity ratings here:
 [Legende Eaternity Scores](https://eaternity.org/assets/2019-09-16-LegendeEaternity.pdf)
