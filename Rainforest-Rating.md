@@ -7,8 +7,7 @@
 We defined “critical ingredients”, thus ingredients where their production is known to cause tropical rainforest deforestation. The critical ingredients are
 * Palm oil
 * Soy
-* Animal products: beef meat, pork meat, chicken meat, egg, milk products (because they are
-* fed with soy)
+* Animal products: beef meat, pork meat, chicken meat, egg, milk products (because they are fed with soy)
 * Fish from fish farms (because they are fed with soy)
 
 We accept labels that guarantee through their certification that no tropical rainforest was cut, as well as producers that have shown high commitment to guarantee no deforestation.
