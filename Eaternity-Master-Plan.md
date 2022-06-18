@@ -1,6 +1,6 @@
 Eaternity's goal is "**Accelerating the World's Transition to a Sustainable Food System.**"
 
-`i.e. Basically, we ask ourselves the question of the fastest way to a sustainable food system. From the analysis of this goal In the context of the market, our assets, and opportunities, the following "master plan" emerged:`
+`i.e. Basically, we ask ourselves the question of the fastest way to a sustainable food system. From the analysis of this goal In the context of the market, our assets, and opportunities, the following "master plan" came together:`
 
 * **0.** **Have a culture of innovation and collaboration**: Make our business decisions to maximize the acceleration of the societal transition towards a sustainable food system.
 * **1.** **Shape a profitable pathway**: While doing this, we will sell, develop and provide an accurate, affordable, and constructive environmental operating system (for decisions and communication) for all major food providing business segments (Producer: _Score_, Restaurants: _Gastro_, Retail: _Lean_)
