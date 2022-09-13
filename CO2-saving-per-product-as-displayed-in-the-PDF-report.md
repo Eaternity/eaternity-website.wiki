@@ -6,10 +6,10 @@ Hence we multiply the percentage with the total amount of the food, as follows:
 
 * co2value= 2667
 * DRU = 0.32
-* Global CO₂ / DRU ratio = 3994
-* Reduction value: 3994*0.32-2667 = -1389
+* Global CO₂ / DRU ratio = 3894
+* Reduction value: 3894*0.32-2667 = -1421
 
-In this example, consuming this food would reduce 1389 g CO₂eq. For the best foods, those that saved the most CO₂, we display a ranking in our pdf report.
+In this example, consuming this food would reduce 1421 g CO₂eq. For the best foods, those that saved the most CO₂, we display a ranking in our pdf report.
 
 ![Savings per product](https://eaternity.org/img/professional/savings-report.jpg)
 
