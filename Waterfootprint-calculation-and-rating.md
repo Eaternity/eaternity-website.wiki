@@ -4,9 +4,9 @@ Globally, we have enough fresh water resources, but water is not evenly distribu
 
 Eaternity provides water scarcity footprint for a product or a menu and its ingredients dependent on the fresh water footprint of the product in that region and the water scarcity of the region. The stars display if the value is good compared to the average.
 
-* 3 stars: Very low consumption of scarce water (less than the average)
-* 2 stars: Lies in the goal of a water-saving diet (reduces on average consumption by 50% on average)
-* 1 star: Uses more scarce water than good (30% worse than the average)
+* 3 stars: Optimal consumption of scarce water (less than the average)
+* 2 stars: Very low consumption of scarce water (max. twice the average)
+* 1 star: Substantially higher consumption of scarce water (at least four times the average)
 
 The average is calculated based on a weighted average of over 76'000 menus with their actual sales numbers collected over the years from over 50 restaurants. The value therefor corresponds to our current diet in Europe.
 
