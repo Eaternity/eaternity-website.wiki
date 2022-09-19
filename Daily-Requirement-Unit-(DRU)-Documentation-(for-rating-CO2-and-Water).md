@@ -30,4 +30,4 @@ and the sum of all divided by 5
 Example
 100g whole-grain cereals contains 10g proteins, 7g fats, 1434 KJ, 16g water - 84g dry-weight. Hence the DRU is: (10/50 + 7/66 + (1434 - 17 x 10 - 37 x 7)/6000 + 16/2500 + 84 /600) / 5 = 0.124
 
-Given a CO₂ value of 85g CO₂ / 100g - now we have 685 g CO₂/DRU. This currently scores 82.5% better than all our products.
+Given a CO₂ value of 85g CO₂ / 100g - now we have 685 g CO₂/DRU. This currently scores 91.2% better than all our products.
